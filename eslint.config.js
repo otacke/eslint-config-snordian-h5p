@@ -61,7 +61,16 @@ export default [{
       // SNORDIAN specific rules
       'curly': ['error', 'all'],
       '@stylistic/js/arrow-parens': ['error', 'always'],
-      '@stylistic/js/object-curly-spacing': ['error', 'always'],
+      '@stylistic/js/list-style': ['error', {
+        overrides: {
+          '{}': {
+            singleLine: { spacing: 'always' },
+          },
+          '[]': 'off',
+          '()': 'off',
+          '<>': 'off',
+        },
+      }],
       'prefer-template': ['error'],
       'no-await-in-loop': ['error'],
       'no-self-compare': ['error'],
